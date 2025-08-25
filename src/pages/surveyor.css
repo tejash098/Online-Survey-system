@@ -1,0 +1,167 @@
+/* Wrapper container */
+.surveyor-wrapper {
+  padding: 2rem;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: white;
+}
+  
+  /* Dashboard main container */
+  .surveyor-dashboard {
+  background: white;
+  color: black;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  }
+  
+  /* Buttons */
+  .surveyor-logout-button,
+  .surveyor-survey-dashboard-button {
+    background-color: #1976d2;
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    width: fit-content;
+    transition: background-color 0.3s ease;
+    align-self: flex-end;
+  }
+  
+  .surveyor-logout-button:hover,
+  .surveyor-survey-dashboard-button:hover {
+    background-color: #115293;
+  }
+  
+  /* Headings */
+  .surveyor-dashboard h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  .surveyor-dashboard h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Warning message for returned surveys */
+  .surveyor-warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  
+  /* Form styles */
+.surveyor-dashboard form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Increased spacing between form items */
+  padding: 20px 0;
+}
+
+/* Input labels */
+.surveyor-dashboard label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Input fields */
+.surveyor-dashboard input[type="text"] {
+  padding: 12px 16px; /* More padding inside inputs */
+  border: 1.5px solid #ccc;
+  border-radius: 8px; /* More rounded corners */
+  font-size: 16px;
+  width: 100%;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Focused input field */
+.surveyor-dashboard input[type="text"]:focus {
+  outline: none;
+  border-color: #1976d2;
+  background-color: #f9f9f9;
+}
+
+/* Submit button */
+.surveyor-dashboard button[type="submit"] {
+  background-color: #388e3c;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: center;
+  width: auto; /* Make it fit its content */
+  min-width: 180px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect */
+.surveyor-dashboard button[type="submit"]:hover {
+  background-color: #2e7d32;
+}
+
+  
+  /* Success message */
+  .surveyor-success-message {
+    margin-top: 15px;
+    color: #2e7d32;
+    font-weight: 700;
+  }
+  
+  /* Dropdown and select styling */
+.surveyor-dashboard select {
+  padding: 12px 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+  background-color: white;
+}
+
+.surveyor-dashboard select:focus {
+  outline: none;
+  border-color: #1976d2;
+  background-color: #f9f9f9;
+}
+
+/* Textarea styling */
+.surveyor-dashboard textarea {
+  padding: 12px 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+  background-color: white;
+}
+
+.surveyor-dashboard textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+  background-color: #f9f9f9;
+}

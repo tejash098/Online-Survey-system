@@ -1,0 +1,12 @@
+As you people have completed remarks project. Please extend this project to include user and role functionalitis. There are three types of users. 1. Admin 2. Supervisor and 3. Surveyor.
+
+1. Admin creates multiple supervisors assigns a set of cities to each of the supervisor
+2. The Supervisor creates multiple surveyors and assign a city to each of the surveyors.
+3. Surveyors start the survey of its assigned city and enter remarks about the city such as cleanness standards, visiting places and population etc. 
+//Once surveyor close the survey. Supervior can review the remarks of its surveyors. If supervisor agrees with the remark it approves the remarks once remark is approved by the supervisor the survey of that city is closed. Once survey is closed remark is final no one is allowed to edit. But if supervisor is not agree with remark supervisor can update the improving comment on the survey and the survey of that city is returned backed to the surveyor. The surveyor based on the improving comments  updates the remarks which is further goes to the supervisor for approval.
+4. Supervisor can see the list of its all assiged cities and survey status.
+5. Admjn can view the remarks of all the cities.
+6. A supervisor and a surveyor is allowed to see remarks of its assigned cities. Both are not authorized to see others' remarks.
+7. Admin can see remarks of all cities.
+8. Password change functionality, token based login/logout system should also be present in the system
+Through this simple project you will learn about implementation of authorization and roles in a system.

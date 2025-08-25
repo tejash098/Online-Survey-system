@@ -1,0 +1,664 @@
+/* Login.js Specific CSS */
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.login-container-modern {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  width: 400px;
+  max-width: 90%;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  color: #333;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.icon {
+  margin-right: 0.5rem;
+  color: #666;
+}
+
+.role-select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.login-btn {
+  padding: 0.75rem;
+  background-color: #2575fc;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #1a5ed6;
+  text-decoration: underline;
+}
+
+.login-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.footer-button {
+  margin: 0.5rem 0;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #2575fc;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-button:hover {
+  background-color: #1a5ed6;
+  text-decoration: underline;
+}
+
+/* SignupAdmin.js Specific CSS */
+
+.signup-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #11998e, #38ef7d);
+}
+
+.signup-container-modern {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  width: 400px;
+  max-width: 90%;
+}
+
+.signup-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  color: #333;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.signup-input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.signup-input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.signup-icon {
+  margin-right: 0.5rem;
+  color: #666;
+}
+
+.signup-btn {
+  padding: 0.75rem;
+  background-color: #38ef7d;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-btn:hover {
+  background-color: #32d470;
+  text-decoration: underline;
+}
+
+.signup-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.signup-footer-button {
+  margin: 0.5rem 0;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #38ef7d;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+.signup-footer-button:hover {
+  background-color: #32d470;
+  text-decoration: underline;
+}
+
+/* ChangePassword.js Specific CSS */
+
+.change-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #ee0979, #ff6a00);
+}
+
+.change-container {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  width: 400px;
+  max-width: 90%;
+}
+
+.change-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  color: #333;
+}
+
+.change-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.change-input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.change-input-group input,
+.change-role-select {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.change-icon {
+  margin-right: 0.5rem;
+  color: #666;
+}
+
+.change-role-select {
+  border-radius: 6px;
+  background-color: #f0f0f0;
+}
+
+.change-btn {
+  padding: 0.75rem;
+  background-color: #ee0979;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.change-btn:hover {
+  background-color: #d1076f;
+}
+
+.change-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.change-footer-button {
+  margin: 0.5rem 0;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #ee0979;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  text-decoration: underline;
+  font-size: 0.95rem;
+}
+.change-footer-button:hover {
+  background-color: #d1076f;
+}
+
+/* AdminDashboard.js Specific Styles */
+
+.admin-wrapper {
+  padding: 2rem;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: white;
+}
+
+.admin-dashboard-container {
+  background: white;
+  color: black;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.admin-top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.admin-logout-button,
+.admin-survey-dashboard-button,
+.admin-create-btn,
+.admin-assign-btn {
+  padding: 0.5rem 1rem;
+  background-color: #203a43;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admin-logout-button:hover,
+.admin-survey-dashboard-button:hover,
+.admin-create-btn:hover,
+.admin-assign-btn:hover {
+  background-color: #2c5364;
+}
+
+.admin-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #203a43;
+}
+
+.admin-form-container,
+.admin-assign-city {
+  margin-bottom: 2rem;
+}
+
+.admin-form-container input,
+.admin-city-select {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  width: 100%;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.admin-supervisor-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f8f8f8;
+}
+
+.admin-supervisor-table th,
+.admin-supervisor-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.admin-supervisor-table th {
+  background-color: #203a43;
+  color: white;
+}
+
+/* AdminSurveyDashboard.js Specific Styles */
+
+.admin-survey-dashboard-container {
+  background: #ffffff;
+  color: #333;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.admin-survey-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.admin-back-button {
+  padding: 0.5rem 1rem;
+  background-color: #203a43;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-back-button:hover {
+  background-color: #2c5364;
+}
+
+.admin-survey-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-filter-input,
+.admin-filter-select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  min-width: 200px;
+}
+
+.admin-survey-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f4f4f4;
+}
+
+.admin-survey-table th,
+.admin-survey-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.admin-survey-table th {
+  background-color: #203a43;
+  color: white;
+}
+
+/* SupervisorDashboard Scoped Styles */
+
+.supervisor-wrapper {
+  padding: 2rem;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: white;
+}
+
+.supervisor-dashboard-container {
+  background: #ffffff;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  color: #333;
+}
+
+.supervisor-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.supervisor-logout-button,
+.supervisor-create-btn,
+.supervisor-assign-btn,
+.supervisor-dashboard-button {
+  padding: 0.5rem 1rem;
+  background-color: #203a43;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.supervisor-logout-button:hover,
+.supervisor-create-btn:hover,
+.supervisor-assign-btn:hover,
+.supervisor-dashboard-button:hover {
+  background-color: #2c5364;
+}
+
+.supervisor-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #203a43;
+}
+
+.supervisor-form-container form,
+.supervisor-assign-city {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.supervisor-form-container input,
+.supervisor-assign-city select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  display: block;
+  margin: 0.5rem 0;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.supervisor-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.supervisor-table th,
+.supervisor-table td {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.supervisor-table th {
+  background-color: #203a43;
+  color: white;
+}
+
+/* SupervisorReviewDashboard Scoped Styles */
+
+.supervisor-review-wrapper {
+  padding: 2rem 1rem;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.supervisor-review-dashboard-container {
+  max-width: 900px;
+  width: 100%;
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  color: #222;
+}
+
+.supervisor-review-title {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #203a43;
+  text-align: center;
+}
+
+.supervisor-review-back-button {
+  background-color: #4a90e2;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.supervisor-review-back-button:hover {
+  background-color: #357abd;
+}
+
+.supervisor-review-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.supervisor-review-filter-city,
+.supervisor-review-filter-status {
+  flex: 1 1 200px;
+  padding: 0.5rem 0.75rem;
+  border: 1.8px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #2d3748;
+  outline-offset: 2px;
+}
+
+.supervisor-review-filter-city:focus,
+.supervisor-review-filter-status:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px #4a90e2;
+}
+
+.supervisor-review-no-surveys {
+  font-style: italic;
+  color: #718096;
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 1.1rem;
+}
+
+.supervisor-review-survey-card {
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.6rem;
+  background-color: #fefefe;
+  box-shadow: 0 2px 5px rgba(32, 58, 67, 0.08);
+}
+
+.supervisor-review-city-name {
+  margin-bottom: 0.8rem;
+  color: #203a43;
+}
+
+.supervisor-review-survey-card p {
+  margin: 0.3rem 0;
+  color: #4a5568;
+}
+
+.supervisor-review-action-group {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.supervisor-review-approve-button,
+.supervisor-review-return-button {
+  background-color: #2f855a;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 0.45rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 120px;
+}
+
+.supervisor-review-approve-button:hover {
+  background-color: #276749;
+}
+
+.supervisor-review-return-button {
+  background-color: #c53030;
+}
+
+.supervisor-review-return-button:hover {
+  background-color: #9b2c2c;
+}
+
+.supervisor-review-comment-input {
+  flex-grow: 1;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 1rem;
+  color: #2d3748;
+  min-width: 200px;
+  outline-offset: 2px;
+}
+
+.supervisor-review-comment-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px #4a90e2;
+}
